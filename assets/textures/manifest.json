@@ -1,0 +1,91 @@
+{
+ "style": "photorealistic, seamless tileable, top-down flat, even lighting, no shadows, no objects, no text",
+ "textures": {
+  "bark": {
+   "file": "bark.webp",
+   "size": 512,
+   "use": "vegetation"
+  },
+  "canvas": {
+   "file": "canvas.webp",
+   "size": 512,
+   "use": "built"
+  },
+  "cliff": {
+   "file": "cliff.webp",
+   "size": 512,
+   "use": "terrain"
+  },
+  "cloud-puff": {
+   "file": "cloud-puff.webp",
+   "size": 512,
+   "use": "sky"
+  },
+  "crate-wood": {
+   "file": "wood-planks.webp",
+   "size": 1024,
+   "use": "built"
+  },
+  "deer-fur": {
+   "file": "deer-fur.webp",
+   "size": 1024,
+   "use": "animals"
+  },
+  "dirt": {
+   "file": "dirt.webp",
+   "size": 512,
+   "use": "terrain"
+  },
+  "grass": {
+   "file": "grass.webp",
+   "size": 512,
+   "use": "terrain"
+  },
+  "leaves": {
+   "file": "leaves.webp",
+   "size": 512,
+   "use": "vegetation"
+  },
+  "rock": {
+   "file": "rock.webp",
+   "size": 512,
+   "use": "terrain"
+  },
+  "rusted-metal": {
+   "file": "rusted-metal.webp",
+   "size": 1024,
+   "use": "built"
+  },
+  "sand": {
+   "file": "sand.webp",
+   "size": 512,
+   "use": "terrain"
+  },
+  "stone-wall": {
+   "file": "stone-wall.webp",
+   "size": 1024,
+   "use": "built"
+  },
+  "thatch": {
+   "file": "thatch.webp",
+   "size": 512,
+   "use": "built"
+  },
+  "water": {
+   "file": "water.webp",
+   "size": 512,
+   "use": "water"
+  },
+  "wolf-fur": {
+   "file": "wolf-fur.webp",
+   "size": 1024,
+   "use": "animals"
+  },
+  "wood-planks": {
+   "file": "wood-planks.webp",
+   "size": 1024,
+   "use": "built"
+  }
+ },
+ "version": 1
+}
