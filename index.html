@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stranded — Island Survival</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#0a1418;font-family:system-ui,sans-serif;color:#e8f0e8}
+  #app{position:fixed;inset:0}
+  canvas{display:block}
+  #hud{position:fixed;inset:0;pointer-events:none;z-index:5}
+  .bar{height:10px;background:rgba(0,0,0,.5);border-radius:5px;overflow:hidden}
+  .bar>i{display:block;height:100%}
+  #stats{position:absolute;top:14px;left:14px;width:220px;display:grid;gap:6px;font-size:12px;text-shadow:0 1px 2px #000}
+  #objective{position:absolute;top:14px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.55);padding:8px 14px;border-radius:8px;font-size:13px}
+  #hotbar{position:absolute;bottom:14px;left:50%;transform:translateX(-50%);display:flex;gap:6px;pointer-events:none}
+  #hotbar div{width:44px;height:44px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.25);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:11px;text-align:center}
+  #crosshair{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:20px;opacity:.8}
+  #menu{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(5,15,20,.82);z-index:10;text-align:center}
+  #menu .card{max-width:560px;padding:32px}
+  #menu h1{font-size:42px;margin:0 0 8px;letter-spacing:2px}
+  #menu button{pointer-events:auto;background:#e8a33d;color:#111;border:0;padding:12px 28px;font-size:16px;border-radius:8px;cursor:pointer;margin-top:16px}
+  #toast{position:absolute;bottom:72px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.6);padding:6px 12px;border-radius:6px;font-size:13px}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="hud">
+  <div id="stats">
+    <div>Health <div class="bar"><i id="healthBar" style="width:100%;background:#e5484d"></i></div></div>
+    <div>Hunger <div class="bar"><i id="hungerBar" style="width:100%;background:#e8a33d"></i></div></div>
+    <div>Thirst <div class="bar"><i id="thirstBar" style="width:100%;background:#3d9be8"></i></div></div>
+    <div>Stamina <div class="bar"><i id="staminaBar" style="width:100%;background:#7dd87d"></i></div></div>
+    <div id="clock">Day 1 — 09:00</div>
+  </div>
+  <div id="objective">Find the plane wreck. Gather wood and stone.</div>
+  <div id="crosshair">+</div>
+  <div id="hotbar"><div>1<br>Axe</div><div>2<br>—</div><div>3<br>—</div><div>4<br>—</div><div>5<br>—</div></div>
+  <div id="toast"></div>
+</div>
+<div id="menu"><div class="card">
+  <h1>STRANDED</h1>
+  <p>Island survival. Gather, craft, build a shelter, survive the nights, light the signal fire on Signal Hill on Day 3.</p>
+  <p style="font-size:13px;opacity:.8">WASD move &nbsp;·&nbsp; Mouse look &nbsp;·&nbsp; Shift sprint &nbsp;·&nbsp; E gather &nbsp;·&nbsp; Tab inventory &nbsp;·&nbsp; Click to lock mouse</p>
+  <button id="playBtn">Play</button>
+  <p id="loadStatus" style="font-size:12px;opacity:.7"></p>
+</div></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
